@@ -1,0 +1,116 @@
+{
+ "conformal": {
+  "B-DP": {
+   "cells": {
+    "all": {
+     "n": 102,
+     "q": {
+      "log_radius": 3.4300781112406002,
+      "delta": 4.835149002791896,
+      "length": 3.8999730000842616,
+      "pc_xy": 3.5615766737696024,
+      "pt_xy": 4.345386418955677
+     }
+    },
+    "LH3/turn1": {
+     "n": 59,
+     "q": {
+      "log_radius": 3.1410598715399907,
+      "delta": 4.236053260413215,
+      "length": 3.905177042865655,
+      "pc_xy": 4.3600941880965784,
+      "pt_xy": 4.345386418955677
+     }
+    }
+   },
+   "counts": {
+    "LH3/turn1": 59,
+    "LH3/turn0": 13,
+    "LH2/turn0": 7,
+    "LH2/turn1": 10,
+    "LH3/turn2": 9,
+    "LH0/turn0": 1,
+    "LH1/turn0": 1,
+    "LH1/turn2": 1,
+    "LH0/turn2": 1
+   },
+   "alpha": 0.05,
+   "minimum_bin": 30,
+   "matched": 102
+  },
+  "E-NC": {
+   "cells": {
+    "all": {
+     "n": 8,
+     "q": {
+      "log_radius": Infinity,
+      "delta": Infinity,
+      "length": Infinity,
+      "pc_xy": Infinity,
+      "pt_xy": Infinity
+     }
+    }
+   },
+   "counts": {
+    "LH3/turn1": 5,
+    "LH3/turn0": 3
+   },
+   "alpha": 0.05,
+   "minimum_bin": 30,
+   "matched": 8
+  },
+  "E-unknown": {
+   "cells": {
+    "all": {
+     "n": 86,
+     "q": {
+      "log_radius": 1.9104503676811162,
+      "delta": 3.521584052994636,
+      "length": 2.7985255741357165,
+      "pc_xy": 3.072201969237323,
+      "pt_xy": 2.16457018856568
+     }
+    },
+    "LH3/turn1": {
+     "n": 48,
+     "q": {
+      "log_radius": 2.9009193126041692,
+      "delta": 3.930418564222278,
+      "length": 2.922308547371466,
+      "pc_xy": 3.2296154347466675,
+      "pt_xy": 2.16457018856568
+     }
+    }
+   },
+   "counts": {
+    "LH3/turn0": 17,
+    "LH3/turn1": 48,
+    "LH3/turn2": 11,
+    "LH2/turn0": 5,
+    "LH1/turn1": 1,
+    "LH2/turn1": 3,
+    "LH1/turn0": 1
+   },
+   "alpha": 0.05,
+   "minimum_bin": 30,
+   "matched": 86
+  }
+ },
+ "endpoint_fractions": {
+  "B-DP": {
+   "pc": 0.0,
+   "pt": 0.07892872427497888,
+   "n": 102
+  },
+  "E-NC": {
+   "pc": 0.0,
+   "pt": 0.0,
+   "n": 8
+  },
+  "E-unknown": {
+   "pc": 0.09546909570513204,
+   "pt": 0.109162687849223,
+   "n": 86
+  }
+ }
+}

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Finding Whole Curves: code and data"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Xu
+    given-names: Yifan
+    affiliation: University of Cincinnati
+  - family-names: Li
+    given-names: Zhixia
+    affiliation: University of Cincinnati
+  - family-names: Wei
+    given-names: Heng
+    affiliation: University of Cincinnati
+  - family-names: Zhang
+    given-names: Guohui
+    affiliation: University of Hawaiʻi at Mānoa
+preferred-citation:
+  type: article
+  title: "Finding Whole Curves for Automated Vehicles from Road-Map Vertices Alone"
+  authors:
+    - family-names: Xu
+      given-names: Yifan
+    - family-names: Li
+      given-names: Zhixia
+    - family-names: Wei
+      given-names: Heng
+    - family-names: Zhang
+      given-names: Guohui
+  journal: "Transportation Research Part C: Emerging Technologies"
+  status: submitted
+  year: 2026

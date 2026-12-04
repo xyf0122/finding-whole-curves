@@ -1,0 +1,25 @@
+{
+ "strata": {
+  "S-digitised / mixed": {
+   "n": 439,
+   "pc": 0.08884779674874067,
+   "pt": 0.18832049522766678,
+   "median_outward_pc": 0.08884779674874067,
+   "median_outward_pt": 0.18832049522766678
+  },
+  "S-digitised / densified": {
+   "n": 1278,
+   "pc": 0.19091911085642305,
+   "pt": 0.27244734236796153,
+   "median_outward_pc": 0.19091911085642305,
+   "median_outward_pt": 0.27244734236796153
+  },
+  "S-digitised / unmixed": {
+   "n": 1619,
+   "pc": 0.16246305983785164,
+   "pt": 0.16638793309796868,
+   "median_outward_pc": 0.16246305983785164,
+   "median_outward_pt": 0.16638793309796868
+  }
+ }
+}

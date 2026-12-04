@@ -1,0 +1,5 @@
+panel,route,road,start_m,end_m,length_ft,median_chord_ft,vertices,refs,refs_marked,confirmed,potential,marks_on_refs,frozen,repaired
+a,C008041200N,county,8300.0,9900.0,5249,48.1,45,3,3,2,1,3,,
+b,080-KY-1439  -000,KY,12960.0,14760.0,5906,47.5,88,8,8,5,1,6,,
+c,12-3001-0,state,9990.0,10971.0,3219,59.8,35,5,5,4,1,5,,
+d,75,Czech test,0.0,1910.968913,6270,36.3,152,4,4,3,1,4,abstained:material_grid,processed_S

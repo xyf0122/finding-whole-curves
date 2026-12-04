@@ -1,0 +1,25 @@
+state,cohort,population,counties,references,first_in_list,first_chord_family,first_meter_family,listed_order,physical_order_qualification
+IA,unseen,all,42,4249,1h,1h,25m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,unseen,map-visible,42,1094,1h,1h,25m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,unseen,safety R<=300,42,2196,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,unseen,safety R<=600,42,2836,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,all_counties,all,99,21417,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,all_counties,map-visible,99,6022,1h,1h,25m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,all_counties,safety R<=300,99,9867,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+IA,all_counties,safety R<=600,99,13881,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,unseen,all,64,72422,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,unseen,map-visible,64,29416,1.5h,1.5h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,unseen,safety R<=300,64,34862,3h,3h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,unseen,safety R<=600,64,47428,3h,3h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,all_counties,all,120,142685,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,all_counties,map-visible,120,62346,1.5h,1.5h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,all_counties,safety R<=300,120,68361,3h,3h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+KY,all_counties,safety R<=600,120,93286,3h,3h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,unseen,all,17,36693,2h,2h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,unseen,map-visible,17,23041,1.5h,1.5h,50m,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,unseen,safety R<=300,17,14999,3h,3h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,unseen,safety R<=600,17,23461,3h,3h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,all_counties,all,67,154396,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,all_counties,map-visible,67,93278,1.5h,1.5h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,all_counties,safety R<=300,67,62746,,,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering
+PA,all_counties,safety R<=600,67,99533,3h,3h,,"1h,1.5h,2h,3h,25m,50m; sign_only excluded",h varies by piece; meter and chord families have no common universal physical ordering

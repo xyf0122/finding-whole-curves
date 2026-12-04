@@ -1,0 +1,66 @@
+{
+ "model": {
+  "spec": {
+   "bend_significance": true,
+   "endpoint_convention": "outer",
+   "minimum_length": 25.0,
+   "penalty": 0.05,
+   "radius_method": "single_circle_gls",
+   "tangent_slope": 0.0005,
+   "spacing_cells": true,
+   "split_component": "hinge"
+  },
+  "admission": {
+   "default": 0.7196261682242994,
+   "screening": 0.1897168493476682,
+   "proposal_setting": "s0125"
+  },
+  "dense_layers": {
+   "reference_spacing": 15.982843938663278,
+   "trigger_fraction": 0.8,
+   "selection_spacing": 35.0
+  }
+ },
+ "seed": 20261112,
+ "presets": {
+  "strict": "confirmed tier, bends that pass the test only",
+  "default": "both tiers, learned admissions with probability at least admission.default",
+  "screening": "both tiers, learned admissions with probability at least admission.screening"
+ },
+ "map_check": {
+  "safety_factor": 10.0,
+  "roughness_quantile": 0.1,
+  "minimum_roughness_values": 20
+ },
+ "safety_filter": {
+  "radius_ft": 1968.5,
+  "radius_m": 600.0,
+  "deflection_deg": 10.0
+ },
+ "scoring": {
+  "crossing_tolerance_chords": 1.0,
+  "map_visibility_threshold": 3.0,
+  "straight_road_clearance_m": 200.0,
+  "strict_precision_iou": 0.5,
+  "bootstrap_draws": 2000
+ },
+ "benchmarks": {
+  "ai_tsai": {
+   "spacing_m": 5.0,
+   "tie_tol_m": 0.2,
+   "delta_min_deg": 5.0,
+   "r_max_m": "inf",
+   "defl_min_deg": 0.0
+  },
+  "bejleri": {
+   "threshold_scale": 1.0
+  },
+  "curvefinder": {
+   "threshold_degrees": 1.25
+  },
+  "roca": {
+   "dp_tolerance_m": 0.1,
+   "r_max_m": 2000.0
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "curves": {
+  "curve_id": {
+   "unit": "text",
+   "description": "Stable curve identifier across tiers and presets"
+  },
+  "route_id": {
+   "unit": "text",
+   "description": "Source route identifier; reporting only"
+  },
+  "piece_id": {
+   "unit": "text",
+   "description": "Source route-piece identifier; reporting only"
+  },
+  "tier": {
+   "unit": "text",
+   "description": "curve or potential"
+  },
+  "basis": {
+   "unit": "text",
+   "description": "Reported evidence: passed the test, failed the test, non-digitized lineage, learned admission, clear-curve rule or promotion"
+  },
+  "dir": {
+   "unit": "text",
+   "description": "L for positive signed Delta; R for negative; null for zero/unavailable"
+  },
+  "pc_x": {
+   "unit": "native CRS",
+   "description": "PC easting/x"
+  },
+  "pc_y": {
+   "unit": "native CRS",
+   "description": "PC northing/y"
+  },
+  "pt_x": {
+   "unit": "native CRS",
+   "description": "PT easting/x"
+  },
+  "pt_y": {
+   "unit": "native CRS",
+   "description": "PT northing/y"
+  },
+  "pi_x": {
+   "unit": "native CRS",
+   "description": "Circular chord-construction PI x"
+  },
+  "pi_y": {
+   "unit": "native CRS",
+   "description": "Circular chord-construction PI y"
+  },
+  "pi_r95_ft": {
+   "unit": "international ft",
+   "description": "Approximate independent-normal 95% PI distance radius, 2000 draws"
+  },
+  "pc_ci_ft": {
+   "unit": "international ft",
+   "description": "Maximum distance from unchanged station estimate to clipped station bounds; approximate position radius"
+  },
+  "pt_ci_ft": {
+   "unit": "international ft",
+   "description": "Maximum distance from unchanged station estimate to clipped station bounds; approximate position radius"
+  },
+  "pc_meas": {
+   "unit": "source measure",
+   "description": "PC route measure; reporting only, no inferred distance unit"
+  },
+  "pt_meas": {
+   "unit": "source measure",
+   "description": "PT route measure; reporting only, no inferred distance unit"
+  },
+  "delta_deg": {
+   "unit": "degrees",
+   "description": "Signed deflection; positive is left"
+  },
+  "delta_lo": {
+   "unit": "degrees",
+   "description": "Existing lower marginal signed deflection bound"
+  },
+  "delta_hi": {
+   "unit": "degrees",
+   "description": "Existing upper marginal signed deflection bound"
+  },
+  "r_ft": {
+   "unit": "international ft",
+   "description": "Single-circle GLS radius"
+  },
+  "r_lo_ft": {
+   "unit": "international ft",
+   "description": "Existing lower marginal radius bound"
+  },
+  "r_hi_ft": {
+   "unit": "international ft",
+   "description": "Existing upper marginal radius bound"
+  },
+  "len_ft": {
+   "unit": "international ft",
+   "description": "PT-PC map station length along centreline"
+  },
+  "len_lo_ft": {
+   "unit": "international ft",
+   "description": "Length interval endpoint clipped to [0, retained piece length]; null if unbounded"
+  },
+  "len_hi_ft": {
+   "unit": "international ft",
+   "description": "Length interval endpoint clipped to [0, retained piece length]; null if unbounded"
+  },
+  "t_ft": {
+   "unit": "international ft",
+   "description": "Circular tangent length R tan(|Delta|/2); spirals ignored"
+  },
+  "t_lo_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated lower tangent bound"
+  },
+  "t_hi_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated upper tangent bound"
+  },
+  "e_ft": {
+   "unit": "international ft",
+   "description": "Circular external distance R(sec(|Delta|/2)-1)"
+  },
+  "e_lo_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated lower external bound"
+  },
+  "e_hi_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated upper external bound"
+  },
+  "m_ft": {
+   "unit": "international ft",
+   "description": "Circular middle ordinate R(1-cos(|Delta|/2))"
+  },
+  "m_lo_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated lower middle ordinate bound"
+  },
+  "m_hi_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated upper middle ordinate bound"
+  },
+  "lc_ft": {
+   "unit": "international ft",
+   "description": "Circular long chord 2R sin(|Delta|/2)"
+  },
+  "lc_lo_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated lower long chord bound"
+  },
+  "lc_hi_ft": {
+   "unit": "international ft",
+   "description": "Box-propagated upper long chord bound"
+  },
+  "dc_deg": {
+   "unit": "degrees/100 ft",
+   "description": "Arc definition degree of curve: 5729.578/R_ft"
+  },
+  "dc_lo": {
+   "unit": "degrees/100 ft",
+   "description": "Box-propagated lower degree bound"
+  },
+  "dc_hi": {
+   "unit": "degrees/100 ft",
+   "description": "Box-propagated upper degree bound"
+  },
+  "arc_ratio": {
+   "unit": "dimensionless",
+   "description": "Map length / (R |Delta|); outside [0.8,1.25] flagged"
+  },
+  "test_z": {
+   "unit": "dimensionless",
+   "description": "Bend-test signed interval clearance divided by model Delta SE"
+  },
+  "p_curve": {
+   "unit": "probability",
+   "description": "Display probability; null when not available"
+  },
+  "adm_score": {
+   "unit": "score",
+   "description": "Learned admission score; not a probability"
+  },
+  "lambda": {
+   "unit": "dimensionless",
+   "description": "Existing local separation/planning energy, not a new certificate"
+  },
+  "lineage": {
+   "unit": "text",
+   "description": "Map lineage class"
+  },
+  "sigma_ft": {
+   "unit": "international ft",
+   "description": "Step-0 white vertex noise sigma_w"
+  },
+  "safety": {
+   "unit": "text",
+   "description": "yes/no/boundary at R<=1968.5 ft and |Delta|>=10 degrees"
+  },
+  "validated": {
+   "unit": "boolean",
+   "description": "False whenever any model-level setting differs from defaults"
+  },
+  "pi_diag_ft": {
+   "unit": "international ft",
+   "description": "Distance from chord PI to legacy tangent-intersection PI"
+  },
+  "param_flag": {
+   "unit": "text",
+   "description": "Parameter/interval approximation and domain flags"
+  },
+  "bound_meta": {
+   "unit": "text",
+   "description": "Lossless filter metadata JSON: exact source radius in m and Delta in rad; intervals distinguish missing from signed infinity tokens"
+  },
+  "par_qual": {
+   "unit": "text",
+   "description": "interval / indicative / unbounded; indicative: turn not significant; estimates indicative"
+  },
+  "pc_lo_ft": {
+   "unit": "international ft",
+   "description": "displayed original-map station bound, clipped to its source piece; fitted width retained before clipping"
+  },
+  "pc_hi_ft": {
+   "unit": "international ft",
+   "description": "displayed original-map station bound, clipped to its source piece; fitted width retained before clipping"
+  },
+  "pt_lo_ft": {
+   "unit": "international ft",
+   "description": "displayed original-map station bound, clipped to its source piece; fitted width retained before clipping"
+  },
+  "pt_hi_ft": {
+   "unit": "international ft",
+   "description": "displayed original-map station bound, clipped to its source piece; fitted width retained before clipping"
+  },
+  "dense_rule": {
+   "unit": "boolean",
+   "description": "Dense-map preprocessing was active"
+  },
+  "source_name": {
+   "unit": "text",
+   "description": "Official source; geometry-only comparison"
+  },
+  "map_pc_m": {
+   "unit": "m",
+   "description": "Displayed start on the original source polyline"
+  },
+  "map_pt_m": {
+   "unit": "m",
+   "description": "Displayed end on the original source polyline"
+  },
+  "map_len_m": {
+   "unit": "m",
+   "description": "Displayed original-polyline length between start and end"
+  },
+  "trim": {
+   "unit": "text",
+   "description": "Endpoint adjustment: turning vertices, none_active, or none"
+  },
+  "group_id": {
+   "unit": "text",
+   "description": "Adjacent same-direction marks displayed together; no detection change"
+  },
+  "corner_guard": {
+   "unit": "text",
+   "description": "Whether endpoint protection retained an adjacent dominant corner"
+  },
+  "pc_raw_m": {
+   "unit": "m",
+   "description": "Original mapped start station before endpoint changes"
+  },
+  "pt_raw_m": {
+   "unit": "m",
+   "description": "Original mapped end station before endpoint changes"
+  },
+  "core": {
+   "unit": "text",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "core_from_m": {
+   "unit": "m",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "core_to_m": {
+   "unit": "m",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "core_len_m": {
+   "unit": "m",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "raw_active_from_m": {
+   "unit": "m",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "raw_active_to_m": {
+   "unit": "m",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  },
+  "core_basis": {
+   "unit": "text",
+   "description": "Original-point turning-section display metadata; not a certified extent"
+  }
+ },
+ "curve_points": {
+  "curve_id": {
+   "unit": "text",
+   "description": "Stable curve identifier across tiers and presets"
+  },
+  "type": {
+   "unit": "text",
+   "description": "PC / PI / PT"
+  }
+ },
+ "csv_extra": {
+  "r_m": {
+   "unit": "metres",
+   "description": "Radius"
+  },
+  "len_m": {
+   "unit": "metres",
+   "description": "PT-PC map station length"
+  },
+  "t_m": {
+   "unit": "metres",
+   "description": "Circular tangent length"
+  }
+ },
+ "centrelines": {
+  "route_id": {
+   "unit": "text",
+   "description": "Source route identifier; reporting only"
+  },
+  "piece_id": {
+   "unit": "text",
+   "description": "Source route-piece identifier; reporting only"
+  }
+ },
+ "coordinate_units": "native projected CRS; never converted to agency attribute units",
+ "dimensional_units": "international foot = 0.3048 metre",
+ "filter_metadata": "bound_meta is an opaque lossless source payload in explicitly named m/rad units; displayed dimensional attributes remain international feet and degrees. Signed infinity is a JSON string token, never a numeric GIS value.",
+ "interval_rule": "Existing empirical marginal bands; derived T/E/M/LC/D box-propagated. At exact 95% R and Delta marginal coverage, joint input-box coverage is at least 90%.",
+ "pi_rule": "Approximate independent-normal PC.x,PC.y,PT.x,PT.y,Delta draws; endpoint radial radius preferred, station half-width fallback; each half-width/1.96; invalid draws count as infinite distance.",
+ "simple_circle": "Spirals ignored. PI null at |Delta|>=170 degrees. Null means unavailable, never zero.",
+ "settings": "Nondefault bend-test level, tangent slope, or spline penalty requires a new unvalidated model run",
+ "interval_constraint": "Output only: finite station/length bounds projected to their physical domains. Point estimates and all other intervals remain unchanged.",
+ "dense_mapping": "Geometry and PC/PT coordinate fields are nearest-projected onto the original map. All radius, deflection, length, station intervals, other parameters and scores remain the estimates on thinned input. map_pc_m/map_pt_m/map_len_m describe the original geometry separately. PI and its interval remain the thinned-input circular construction."
+}

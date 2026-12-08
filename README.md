@@ -3,7 +3,7 @@
 Code and data for the paper
 
 > **Finding Whole Curves for Automated Vehicles from Road-Map Vertices Alone**
-> Yifan Xu, Zhixia Li, Heng Wei (University of Cincinnati) and Guohui Zhang (University of Hawaiʻi at Mānoa).
+> Yifan Xu, Zhixia Li, Heng Wei (University of Cincinnati), Guohui Zhang (University of Hawaiʻi at Mānoa) and Chenxi Liu (University of Utah).
 > Submitted to *Transportation Research Part C: Emerging Technologies*.
 
 The method reads the ordered vertices of a road map and nothing else. It measures the noise of each layer, finds bends as heading change points and returns two tiers of horizontal curves: **confirmed** curves, whose deflection interval excludes zero, and **potential** curves. Every mark carries its extent, turn direction, deflection and radius with intervals, and every road carries a status and a reason.

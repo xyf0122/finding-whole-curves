@@ -17,6 +17,9 @@ authors:
   - family-names: Zhang
     given-names: Guohui
     affiliation: University of Hawaiʻi at Mānoa
+  - family-names: Liu
+    given-names: Chenxi
+    affiliation: University of Utah
 preferred-citation:
   type: article
   title: "Finding Whole Curves for Automated Vehicles from Road-Map Vertices Alone"
@@ -29,6 +32,8 @@ preferred-citation:
       given-names: Heng
     - family-names: Zhang
       given-names: Guohui
+    - family-names: Liu
+      given-names: Chenxi
   journal: "Transportation Research Part C: Emerging Technologies"
   status: submitted
   year: 2026
